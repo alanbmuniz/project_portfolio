@@ -1,0 +1,20 @@
+{
+    "project": "pipeline",
+    "requesting_area": "area",
+    "job": "demanda",
+    "source": [
+        {
+            "type": "redshift",
+            "dbDatabase": "database",
+            "schema": "db_",
+            "table": "tb_",
+            "db_port": "0000",
+            "dbHost": "cluster.repositório.redshift.amazonaws.com",
+            "cacheHost": "url_do_cache"
+        }
+    ],
+    "target": [],
+    "params": {
+        "secrets": ["secrets_aws1", "secrets_aws2"]
+    }
+}
